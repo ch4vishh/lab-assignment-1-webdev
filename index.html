@@ -1,43 +1,52 @@
+<!DOCTYPE html>
 <html>
-    <head>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        
+<head>
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-        <div class="container">
-            <div class="eventForm">
-                <form id="form">
-                    <label for="eventTitle">EventTitle</label>
-                    <input type="text" id="eventTitle"><br><br>
-                    <label for="eventDate">EventDate</label>
-                    <input type="date" id="eventDate"><br><br>
-                    <label for="category">Category</label>
-                    <select id="category">
-                        <option value="Conference">Conference</option>
-                        <option value="Workshop">Workshop</option>
-                        <option value="Meetup">Meetup</option>
-                        <option value="Webinar">Webinar</option>
-                        <option value="Social">social</option>
+    <div class="container">
 
-                    </select><br><br>
-                    <label for="Descirption">Description</label>
-                    <textarea id="description"></textarea><br><br>
-                    <button type="submit">Add event </button><br><br>
-                </form>
+        <div class="eventForm">
+            <h2>Create Event</h2>
+            <form id="form">
+                <label>Event Title</label>
+                <input type="text" id="eventTitle">
+
+                <label>Event Date</label>
+                <input type="date" id="eventDate">
+
+                <label>Category</label>
+                <select id="category">
+                    <option value="Conference">Conference</option>
+                    <option value="Workshop">Workshop</option>
+                    <option value="Meetup">Meetup</option>
+                    <option value="Webinar">Webinar</option>
+                    <option value="Social">Social</option>
+                </select>
+
+                <label>Description</label>
+                <textarea id="description"></textarea>
+
+                <button type="submit">Add Event</button>
+            </form>
         </div>
 
         <div class="events">
-            <button>Clear all events </button>
-            <button>Add Sample Events</button>
+            <h2>All Events</h2>
+            <button id="clearBtn">Clear All Events</button>
+            <button id="sampleBtn">Add Sample Events</button>
+
             <div class="cards"></div>
-
-            
-
         </div>
 
-        <div class="dom">you pressed :</div>
+    </div>
 
-        <script src="main.js"></script>
-    </body>
+    <div class="dom">
+        You pressed: <span class="key"></span>
+    </div>
+
+    <script src="main.js"></script>
+</body>
 </html>

@@ -1,20 +1,164 @@
-.card{
-    background-color: bisque;
-    width:150px;
-    position: relative;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
 }
-.deleteCard{
-    position: absolute;
-    top:5px;
-    right:5px;
-    background-color: brown;
-    color:azure;
-    width:20px;
-    height: 20px;
-    border-radius: 50%;
-    display:flex;
+
+body {
+    background: linear-gradient(135deg, #ffe8f0, #e0f7ff);
+    padding: 40px;
+}
+
+/* Main Heading */
+.mainHeading {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 34px;
+    color: #5a4fcf;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
+}
+
+/* Boxes */
+.eventForm, .events {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Form width */
+.eventForm {
+    width: 340px;
+}
+
+/* Section Titles */
+h2 {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 12px;
     font-size: 14px;
+    color: #666;
+}
+
+/* Inputs */
+input, select, textarea {
+    width: 100%;
+    padding: 9px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 2px solid #f0d9ff;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #a29bfe;
+}
+
+/* Textarea */
+textarea {
+    height: 80px;
+    resize: none;
+}
+
+/* Main Buttons */
+button {
+    margin-top: 12px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #a29bfe, #74b9ff);
+    color: white;
+    font-weight: bold;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(116, 185, 255, 0.4);
+}
+
+/* Cards Section */
+.cards {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+/* Event Card */
+.card {
+    background: linear-gradient(135deg, #fff0f6, #e3f2fd);
+    padding: 16px;
+    border-radius: 16px;
+    width: 230px;
+    position: relative;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* Card Title */
+.card h2 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #6c5ce7;
+}
+
+/* Category Button inside Card */
+.card button {
+    background: #ff9ff3;
+    color: #333;
+    font-size: 12px;
+    padding: 5px 8px;
+    border-radius: 6px;
+    margin: 6px 0;
+}
+
+/* Delete Button */
+.deleteCard {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    background: #ff6b81;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 24px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* DOM Key Box */
+.dom {
+    margin-top: 35px;
+    padding: 18px;
+    background: linear-gradient(45deg, #ffeaa7, #fab1a0);
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: #2d3436;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
 }
